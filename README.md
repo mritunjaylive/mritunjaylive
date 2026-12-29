@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋, I'm Mritunjay
 
-<!--
-**mritunjaylive/mritunjaylive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA student, Patna
 
-Here are some ideas to get you started:
+- 🔭 Working on: YOUR_PROJECT
+- 🌱 Learning: YOUR_TOPICS
+- 📫 Reach me: YOUR_EMAIL_OR_LINKEDIN
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+![Skills](https://skillicons.dev/icons?i=c,java,python,php,html,css,js,git)
+
+## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+## 🔥 Streak
+![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+
+## ⚡ Recent Activity
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
